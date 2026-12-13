@@ -1,5 +1,21 @@
 # Smart Local MPLPB
 
+## Start here and how this tool fits
+
+**Use this for:** Ask a bounded local web. Scope-routed retrieval with cited local pages.
+
+**Start here:** [Read setup and examples below](#readme). Example: Ask the example corpus why links must be relative and inspect the cited page.
+
+**Requires:** Python standard library and a prepared local HTML corpus; follow the repository setup. No model is required.
+
+**Relationship to Combined MPLPB:** An earlier independently runnable implementation is preserved in Combined under parts/smart-local/. Its modes and teaching interface keep their own contracts.
+
+[Combined MPLPB](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages) · [This tool in Nabu](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/smart-local-mplpb-a-retrieval-bounded-front-end-for-a-local-web/) · [Choose a tool by task](https://nabu-observation-index.games-inc-5395.chatgpt.site/tools/)
+
+Choose this entry with its own prerequisites, version and evidence. Catalog links
+do not make every feature a dependency of Combined or transfer test results
+between products.
+
 A front end for a local web. Standard library only — no `pip install`, no
 server, no database, no network, no model.
 
