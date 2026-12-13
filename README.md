@@ -223,6 +223,5 @@ run:
 
 ## License
 
-Code: MIT. Documentation and specification text: CC BY 4.0. See `LICENSE`.
+Original project material is available under the [MIT License](LICENSE). Third-party material retains its own notices. See [license scope and retained grants](LICENSE_SCOPE.md).
 
-Mitchell D. McPhetridge
