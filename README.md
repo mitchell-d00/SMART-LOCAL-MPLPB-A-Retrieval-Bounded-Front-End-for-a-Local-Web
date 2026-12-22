@@ -90,7 +90,7 @@ retires the old version to `_log/superseded/` rather than overwriting it, so
 ## Install
 
 ```bash
-git clone https://github.com/<you>/smart-local-mplpb.git
+git clone https://github.com/mitchell-d00/SMART-LOCAL-MPLPB-A-Retrieval-Bounded-Front-End-for-a-Local-Web.git smart-local-mplpb
 cd smart-local-mplpb
 python3 -m mplpb chat site        # works immediately, no install step
 ```
@@ -195,7 +195,10 @@ python3 -m unittest discover -s tests -t .
 ```
 
 52 tests, standard library `unittest`, no fixtures beyond temporary copies of
-the example corpus.
+the example corpus. Linux CI also runs the documented validation and question
+commands directly from a fresh checkout on Python 3.9 and 3.12. The tracked
+`site/`, `tests/`, `docs/` and `tools/` paths are lowercase; spelling and case
+matter on case-sensitive filesystems.
 
 ## What this does not claim
 

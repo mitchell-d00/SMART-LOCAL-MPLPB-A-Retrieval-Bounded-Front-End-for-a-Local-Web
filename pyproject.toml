@@ -24,8 +24,8 @@ classifiers = [
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/mdmcphetridge/smart-local-mplpb"
-Issues = "https://github.com/mdmcphetridge/smart-local-mplpb/issues"
+Homepage = "https://github.com/mitchell-d00/SMART-LOCAL-MPLPB-A-Retrieval-Bounded-Front-End-for-a-Local-Web"
+Issues = "https://github.com/mitchell-d00/SMART-LOCAL-MPLPB-A-Retrieval-Bounded-Front-End-for-a-Local-Web/issues"
 
 [project.scripts]
 mplpb = "mplpb.__main__:main"

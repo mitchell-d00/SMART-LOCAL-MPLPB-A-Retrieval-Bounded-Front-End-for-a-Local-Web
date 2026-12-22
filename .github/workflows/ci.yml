@@ -1,0 +1,26 @@
+name: Linux checkout and documented commands
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  linux:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - python-version: '3.9'
+            os: ubuntu-22.04
+          - python-version: '3.12'
+            os: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-python@v7.1.0
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Run the documented test command
+        run: python3 -m unittest discover -s tests -t .
+      - name: Validate the shipped example using its documented path
+        run: python3 -m mplpb validate site
+      - name: Ask the shipped example without an install step
+        run: python3 -m mplpb ask site 'why must links be relative?'
